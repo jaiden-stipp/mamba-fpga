@@ -27,6 +27,12 @@ The latest [widening retime](state_widen_stage/REPORT.md) reaches 21.77 MHz
 estimated Fmax, still missing 50 MHz. The loop now reaches an
 [arithmetic-unit pipeline boundary](ARITHMETIC_LIMIT.md).
 
+The [matched FP32-state baseline](matched_state_baseline/README.md) compares
+uncompressed and FP16 main state using this same latest pipeline and three
+fitter seeds per format. It separates storage-format costs from historical
+pipeline development; the original 10.39 MHz version remains a historical
+starting point rather than the control for a new compression claim.
+
 ## Data path
 
 ```mermaid

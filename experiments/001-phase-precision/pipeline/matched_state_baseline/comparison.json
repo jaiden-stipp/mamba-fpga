@@ -1,0 +1,255 @@
+{
+  "status": "PASS",
+  "scope": "Matched state-storage comparison, same latest pipeline. Routed virtual-I/O estimates only.",
+  "historical_starting_fmax_MHz": 10.39,
+  "previous_single_build_fmax_MHz": 21.77,
+  "state_formats": {
+    "16": {
+      "main_state_bytes": 2048,
+      "unstalled_cycles_per_tile_token": 1468,
+      "fits": [
+        {
+          "seed": 1,
+          "worst_setup_slack_ns": -27.003,
+          "fmax_MHz": 21.28,
+          "logic_elements": 28654,
+          "registers": 2879,
+          "multiplier_9bit_elements": 105,
+          "logical_memory_bits": 46208,
+          "m9k_blocks": 9,
+          "allocated_m9k_bits": 82944,
+          "virtual_pins": 463,
+          "meets_50MHz": false,
+          "worst_registered_path": {
+            "slack_ns": -27.003,
+            "from": "indices[7][5]",
+            "to": "accum[0][7][9]",
+            "data_delay_ns": 46.916
+          }
+        },
+        {
+          "seed": 2,
+          "worst_setup_slack_ns": -26.144,
+          "fmax_MHz": 21.67,
+          "logic_elements": 28691,
+          "registers": 2879,
+          "multiplier_9bit_elements": 105,
+          "logical_memory_bits": 46208,
+          "m9k_blocks": 9,
+          "allocated_m9k_bits": 82944,
+          "virtual_pins": 463,
+          "meets_50MHz": false,
+          "worst_registered_path": {
+            "slack_ns": -26.144,
+            "from": "trig_ky[2]",
+            "to": "rot_kyns[23]",
+            "data_delay_ns": 46.075
+          }
+        },
+        {
+          "seed": 3,
+          "worst_setup_slack_ns": -25.454,
+          "fmax_MHz": 22.0,
+          "logic_elements": 28690,
+          "registers": 2879,
+          "multiplier_9bit_elements": 105,
+          "logical_memory_bits": 46208,
+          "m9k_blocks": 9,
+          "allocated_m9k_bits": 82944,
+          "virtual_pins": 463,
+          "meets_50MHz": false,
+          "worst_registered_path": {
+            "slack_ns": -25.454,
+            "from": "trig_c[5]",
+            "to": "rot_qyc[8]",
+            "data_delay_ns": 45.386
+          }
+        }
+      ],
+      "median_fmax_MHz": 21.67,
+      "fmax_range_MHz": [
+        21.28,
+        22.0
+      ],
+      "precision_metrics": {
+        "1": [
+          {
+            "dataset": "synthetic",
+            "output_max_abs_error_vs_float64": 0.3312887779180187,
+            "output_relative_rms_vs_float64": 0.00305911064952237,
+            "early_narrowing_max_output_change": 0.0159454345703125
+          },
+          {
+            "dataset": "actual_checkpoint_trace",
+            "output_max_abs_error_vs_float64": 0.03447155457033446,
+            "output_relative_rms_vs_float64": 0.0025666079810513836,
+            "early_narrowing_max_output_change": 0.0023698806762695312
+          }
+        ],
+        "4": [
+          {
+            "dataset": "synthetic",
+            "output_max_abs_error_vs_float64": 0.2361039303360739,
+            "output_relative_rms_vs_float64": 0.002838648432378804,
+            "early_narrowing_max_output_change": 0.0402069091796875
+          },
+          {
+            "dataset": "actual_checkpoint_trace",
+            "output_max_abs_error_vs_float64": 0.08487897012048684,
+            "output_relative_rms_vs_float64": 0.006641034010745459,
+            "early_narrowing_max_output_change": 0.002074003219604492
+          }
+        ]
+      }
+    },
+    "32": {
+      "main_state_bytes": 4096,
+      "unstalled_cycles_per_tile_token": 1468,
+      "fits": [
+        {
+          "seed": 1,
+          "worst_setup_slack_ns": -27.544,
+          "fmax_MHz": 21.03,
+          "logic_elements": 28237,
+          "registers": 2924,
+          "multiplier_9bit_elements": 105,
+          "logical_memory_bits": 62592,
+          "m9k_blocks": 11,
+          "allocated_m9k_bits": 101376,
+          "virtual_pins": 463,
+          "meets_50MHz": false,
+          "worst_registered_path": {
+            "slack_ns": -27.544,
+            "from": "indices[7][5]",
+            "to": "accum[0][4][25]",
+            "data_delay_ns": 47.435
+          }
+        },
+        {
+          "seed": 2,
+          "worst_setup_slack_ns": -27.657,
+          "fmax_MHz": 20.98,
+          "logic_elements": 28233,
+          "registers": 2924,
+          "multiplier_9bit_elements": 105,
+          "logical_memory_bits": 62592,
+          "m9k_blocks": 11,
+          "allocated_m9k_bits": 101376,
+          "virtual_pins": 463,
+          "meets_50MHz": false,
+          "worst_registered_path": {
+            "slack_ns": -27.657,
+            "from": "indices[7][4]",
+            "to": "accum[0][5][9]",
+            "data_delay_ns": 47.578
+          }
+        },
+        {
+          "seed": 3,
+          "worst_setup_slack_ns": -26.849,
+          "fmax_MHz": 21.35,
+          "logic_elements": 28257,
+          "registers": 2924,
+          "multiplier_9bit_elements": 105,
+          "logical_memory_bits": 62592,
+          "m9k_blocks": 11,
+          "allocated_m9k_bits": 101376,
+          "virtual_pins": 463,
+          "meets_50MHz": false,
+          "worst_registered_path": {
+            "slack_ns": -26.849,
+            "from": "trig_c[1]",
+            "to": "rot_qxc[30]",
+            "data_delay_ns": 46.637
+          }
+        }
+      ],
+      "median_fmax_MHz": 21.03,
+      "fmax_range_MHz": [
+        20.98,
+        21.35
+      ],
+      "precision_metrics": {
+        "1": [
+          {
+            "dataset": "synthetic",
+            "output_max_abs_error_vs_float64": 0.3312887779180187,
+            "output_relative_rms_vs_float64": 0.0030238064972970677,
+            "early_narrowing_max_output_change": 0.0
+          },
+          {
+            "dataset": "actual_checkpoint_trace",
+            "output_max_abs_error_vs_float64": 0.0343704650927954,
+            "output_relative_rms_vs_float64": 0.0025673242937255445,
+            "early_narrowing_max_output_change": 0.0
+          }
+        ],
+        "4": [
+          {
+            "dataset": "synthetic",
+            "output_max_abs_error_vs_float64": 0.24088279233558563,
+            "output_relative_rms_vs_float64": 0.0028471766008910967,
+            "early_narrowing_max_output_change": 0.0
+          },
+          {
+            "dataset": "actual_checkpoint_trace",
+            "output_max_abs_error_vs_float64": 0.08396511170679055,
+            "output_relative_rms_vs_float64": 0.006637616517914522,
+            "early_narrowing_max_output_change": 0.0
+          }
+        ]
+      }
+    }
+  },
+  "fitter_seeds": [
+    1,
+    2,
+    3
+  ],
+  "fp16_vs_fp32_feedback": {
+    "1": [
+      {
+        "dataset": "synthetic",
+        "output_count": 256,
+        "different_fp32_output_codes": 246,
+        "max_absolute_output_difference": 0.007125377655029297,
+        "relative_output_rms_vs_fp32_state": 0.00011141620092026107
+      },
+      {
+        "dataset": "actual_checkpoint_trace",
+        "output_count": 256,
+        "different_fp32_output_codes": 248,
+        "max_absolute_output_difference": 0.0007696151733398438,
+        "relative_output_rms_vs_fp32_state": 6.51350006531709e-05
+      }
+    ],
+    "4": [
+      {
+        "dataset": "synthetic",
+        "output_count": 1024,
+        "different_fp32_output_codes": 992,
+        "max_absolute_output_difference": 0.009448051452636719,
+        "relative_output_rms_vs_fp32_state": 0.00017689811677217538
+      },
+      {
+        "dataset": "actual_checkpoint_trace",
+        "output_count": 1024,
+        "different_fp32_output_codes": 992,
+        "max_absolute_output_difference": 0.001018524169921875,
+        "relative_output_rms_vs_fp32_state": 9.08857699288968e-05
+      }
+    ]
+  },
+  "source_sha256": {
+    "experiments/001-phase-precision/pipeline/regression.py": "63f2fe79f03968a50b1389992900d2011915588636a8d512680f94cf39fe28e8",
+    "experiments/001-phase-precision/pipeline/rtl/fp32_functions.svh": "d7e806eb5a65f2243eed386be97287621e83c1ce9ed547be99cb726578e29aeb",
+    "experiments/001-phase-precision/pipeline/rtl/mamba3_cache_ram.sv": "46677d2e1ac9e75e25bd31b69b83c405081ad73cead965c47d0ed768d192d9a8",
+    "experiments/001-phase-precision/pipeline/rtl/tb_fp32.sv": "6e88c7defe9de04d69fc9ceb73484ba9f977e6f65696e60ff329d7dbe3ac2e91",
+    "experiments/001-phase-precision/pipeline/matched_state_baseline/reference.py": "82a0756af51d16db04c3d4e56d1e0eea3880de258dda3650c2696b4a397fc2eb",
+    "experiments/001-phase-precision/pipeline/matched_state_baseline/run_experiment.py": "6b62f533cb5daf616a136cb8abbd38426a353ebf64f5445a85ff41142fa40a02",
+    "experiments/001-phase-precision/pipeline/matched_state_baseline/rtl/mamba3_recurrent_tile.sv": "6af1d5108d22509653b8cb1338592239185fdb965187472eb74646a853f7cdda",
+    "experiments/001-phase-precision/pipeline/matched_state_baseline/rtl/tb_recurrent_tile.sv": "b83d9f09d803ec0ead42acf3b23bd791cb681b9a834c84845d9420a3e4b34e6c"
+  },
+  "physical_operation": false,
+  "inference_speedup_measured": false
+}

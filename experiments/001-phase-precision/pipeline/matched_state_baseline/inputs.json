@@ -1,0 +1,26 @@
+{
+  "source_sha256": {
+    "experiments/001-phase-precision/pipeline/regression.py": "63f2fe79f03968a50b1389992900d2011915588636a8d512680f94cf39fe28e8",
+    "experiments/001-phase-precision/pipeline/rtl/fp32_functions.svh": "d7e806eb5a65f2243eed386be97287621e83c1ce9ed547be99cb726578e29aeb",
+    "experiments/001-phase-precision/pipeline/rtl/mamba3_cache_ram.sv": "46677d2e1ac9e75e25bd31b69b83c405081ad73cead965c47d0ed768d192d9a8",
+    "experiments/001-phase-precision/pipeline/rtl/tb_fp32.sv": "6e88c7defe9de04d69fc9ceb73484ba9f977e6f65696e60ff329d7dbe3ac2e91",
+    "experiments/001-phase-precision/pipeline/matched_state_baseline/reference.py": "82a0756af51d16db04c3d4e56d1e0eea3880de258dda3650c2696b4a397fc2eb",
+    "experiments/001-phase-precision/pipeline/matched_state_baseline/run_experiment.py": "6b62f533cb5daf616a136cb8abbd38426a353ebf64f5445a85ff41142fa40a02",
+    "experiments/001-phase-precision/pipeline/matched_state_baseline/rtl/mamba3_recurrent_tile.sv": "6af1d5108d22509653b8cb1338592239185fdb965187472eb74646a853f7cdda",
+    "experiments/001-phase-precision/pipeline/matched_state_baseline/rtl/tb_recurrent_tile.sv": "b83d9f09d803ec0ead42acf3b23bd791cb681b9a834c84845d9420a3e4b34e6c"
+  },
+  "scratch_id": "cd87625b8595",
+  "parent_commit": "e6848e7",
+  "seed": 3758223410,
+  "fitter_seeds": [
+    1,
+    2,
+    3
+  ],
+  "state_bits": [
+    16,
+    32
+  ],
+  "compute": "FP32 RNE, separate multiply/add",
+  "note": "Same pipeline and issue schedule for both widths. Fixed 32-bit debug output with zero padding for FP16."
+}

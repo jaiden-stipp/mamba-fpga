@@ -1,0 +1,6 @@
+PASS seed=0xe001f032
+Primitive vectors=96112 comparisons=384448
+PASS FP16 rank=1 writes=65536 outputs=512 max_bit_error=0 negative_control=detected unstalled_cycles=[1468]
+PASS FP16 rank=4 writes=65536 outputs=2048 max_bit_error=0 negative_control=detected unstalled_cycles=[1993]
+PASS FP32 rank=1 writes=65536 outputs=512 max_bit_error=0 negative_control=detected unstalled_cycles=[1468]
+PASS FP32 rank=4 writes=65536 outputs=2048 max_bit_error=0 negative_control=detected unstalled_cycles=[1993]

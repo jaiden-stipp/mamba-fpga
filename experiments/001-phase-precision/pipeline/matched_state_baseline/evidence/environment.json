@@ -1,0 +1,9 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.2.6",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python_executable": "C:\\Users\\Orb1t\\Documents\\Codex\\2026-10-19\\base\\work\\mamba-phase\\.venv\\Scripts\\python.exe",
+  "simulator": "Model Technology ModelSim ALTERA STARTER EDITION vsim 10.5b Simulator 2016.10 Oct  5 2016",
+  "vendor_library_sha256": "b8fcaab11387c1a62c538c70a121cfbb1f5f05dbc7b0848d6142f10e322f7df2",
+  "scope": "Environment observed for the existing locked-vector run; no hardware operation."
+}
