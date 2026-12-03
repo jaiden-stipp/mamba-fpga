@@ -14,3 +14,9 @@ This retrospective records when the work was available or discussed. The linked 
 Use the matched FP16 and FP32 controls to evaluate pipelined FP32 arithmetic. Preserve the specified rounding and operation order, track valid signals and state addresses through the added stages, and rerun the bit-exact regression before comparing fitted timing, cycle counts, and FPGA resources. Report the clock constraint and whether it was met. Physical validation requires a board wrapper and replay of known inputs and outputs.
 
 For the application decision, select a sequence task where retained context matters and define how to score it before running comparisons. Measure quality with the complete model and account for input preparation, transfers, and the remaining layers when reporting latency. Keep task quality, tile correctness, and system performance as separate measurements.
+
+## Earlier research directions
+
+- July 3 and September 1, 2026. The [INT8 systolic array](../architecture/int8-systolic-baseline.md) was discussed as a conventional baseline. The September 15 reading notes helped define what the specialized Mamba datapath would need to improve.
+- September 18, 2026. [JEPA inference](../ideas/I005-jepa-inference-profiling.md) was proposed as another hardware direction. The October 7 review left the bottleneck open.
+- October 7, 2026. [Biology and chemistry applications](../ideas/I006-biology-chemistry-applications.md) needed a defined task and hardware bottleneck. The December 3 screen records two candidate workloads for evaluation.
